@@ -1,14 +1,15 @@
 #import <Foundation/Foundation.h>
+#import <objc/runtime.h>
 
 %hook PKFieldDetector
 
 - (void)_startFieldDetectSession {
-    NSLog(@"[kpass] Attempted to start session: %@",
+    NSLog(@"[kpass] %@ %s", self, sel_getName(_cmd));
     return;
 }
 
 - (void)_restartFieldDetectSession {
-    NSLog(@"[kpass] Attempted to restart session");
+    NSLog(@"[kpass] %@ %s", self, sel_getName(_cmd));
     %orig;
 }
 
