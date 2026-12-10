@@ -1,5 +1,3 @@
-#import <PassKitCore/PKFieldDetector.h>
-
 %hook PKFieldDetector
 
 - (void)_setPersistentFieldDetectionEnabled:(BOOL)enabled {
