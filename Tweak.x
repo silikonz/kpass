@@ -1,7 +1,15 @@
+#import <Foundation/Foundation.h>
+
 %hook PKFieldDetector
 
-- (void)fieldDetectSession:(id)session didEnterFieldWithNotification:(id)notification {
+- (void)_startFieldDetectSession {
+    NSLog(@"[NoWallet] Attempted to start session");
     return;
+}
+
+- (void)_restartFieldDetectSession {
+    NSLog(@"[NoWallet] Attempted to restart session");
+    %orig;
 }
 
 %end
