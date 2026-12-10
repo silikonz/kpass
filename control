@@ -1,0 +1,9 @@
+Package: me.kpass
+Name: kpass
+Version: 0.1
+Architecture: iphoneos-arm
+Description: Disable passd NFC reading popup
+Maintainer: me
+Author: me
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
