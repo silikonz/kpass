@@ -3,9 +3,13 @@
 %hook PKFieldDetector
 
 - (void)_startFieldDetectSession {
-    NSLog(@"[NoWallet] Attempted to start session: %@",
-          [NSThread callStackSymbols]);
+    NSLog(@"[kpass] Attempted to start session: %@",
     return;
+}
+
+- (void)_restartFieldDetectSession {
+    NSLog(@"[kpass] Attempted to restart session");
+    %orig;
 }
 
 %end
