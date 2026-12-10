@@ -1,7 +1,7 @@
 %hook PKFieldDetector
 
-- (void)_setPersistentFieldDetectionEnabled:(BOOL)enabled {
-    %orig(NO);
+- (void)fieldDetectSession:(id)session didEnterFieldWithNotification:(id)notification {
+    return;
 }
 
 %end
